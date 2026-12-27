@@ -1,0 +1,85 @@
+<!-- Experiment 9: Responsive Product Grid -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Grid</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f2f6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        /* Tablet */
+        @media (max-width: 1024px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Product Grid</h1>
+
+    <div class="grid">
+        <div class="product">
+            <img src="laptop.jpg" alt="Laptop">
+            <h3>Laptop</h3>
+            <p>&#8377;50,000</p>
+        </div>
+
+        <div class="product">
+            <img src="phone.jpg" alt="Phone">
+            <h3>Phone</h3>
+            <p>&#8377;20,000</p>
+        </div>
+
+        <div class="product">
+            <img src="headphones.jpg" alt="Headphones">
+            <h3>Headphones</h3>
+            <p>&#8377;2,000</p>
+        </div>
+
+        <div class="product">
+            <img src="watch.jpg" alt="Watch">
+            <h3>Watch</h3>
+            <p>&#8377;3,000</p>
+        </div>
+    </div>
+</body>
+</html>

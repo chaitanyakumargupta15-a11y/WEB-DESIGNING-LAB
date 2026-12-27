@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 4 - Hotel Room Booking Form</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+        }
+
+        .booking-form {
+            width: 350px;
+            margin: 40px auto;
+            padding: 20px;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+        .field {
+            margin-bottom: 12px;
+        }
+
+        textarea {
+            width: 95%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="booking-form">
+        <h2>Hotel Room Booking Form</h2>
+
+        <form action="#" method="post">
+            <div class="field">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="field">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="field">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="field">
+                <label for="checkin">Check-in Date:</label>
+                <input type="date" id="checkin" name="checkin" required>
+            </div>
+
+            <div class="field">
+                <label for="checkout">Check-out Date:</label>
+                <input type="date" id="checkout" name="checkout" required>
+            </div>
+
+            <div class="field">
+                <label for="room">Room Type:</label>
+                <select id="room" name="room">
+                    <option value="single">Single Room</option>
+                    <option value="double">Double Room</option>
+                    <option value="deluxe">Deluxe Room</option>
+                    <option value="suite">Suite</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" name="guests"
+                       min="1" max="10" required>
+            </div>
+
+            <div class="field">
+                <label for="requests">Special Requests:</label><br>
+                <textarea id="requests" name="requests"
+                          rows="4"></textarea>
+            </div>
+
+            <button type="submit">Book Now</button>
+            <button type="reset">Reset Form</button>
+        </form>
+    </div>
+
+</body>
+</html>
